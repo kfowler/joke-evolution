@@ -1,0 +1,67 @@
+{
+  "start_time": 1754731062.563571,
+  "tests_run": [
+    "Component Imports",
+    "ACP Infrastructure",
+    "37D Fitness System",
+    "Genome Encoding",
+    "Evolution Engine",
+    "Data Pipeline",
+    "Analysis Tools",
+    "Main System Integration"
+  ],
+  "tests_passed": 1,
+  "tests_failed": 7,
+  "overall_success": false,
+  "component_imports": {
+    "joke_crawler": false,
+    "joke_database": false,
+    "humor_parser": true,
+    "metadata_extractor": false,
+    "context_analyzer": true,
+    "phenotype_analyzer": false,
+    "fitness_dimensions": true,
+    "joke_genome": true,
+    "evolution_engine": true,
+    "fitness_evaluator_37d": true,
+    "fitness_landscape_analyzer": false,
+    "evolution_visualizer": false,
+    "pattern_detector": false,
+    "insight_generator": false
+  },
+  "acp_infrastructure": {
+    "acp_processor": true,
+    "genome_database": true,
+    "vector_engine": true,
+    "parallel_coordinator": true,
+    "acp_available": true
+  },
+  "37d_fitness_system": {
+    "success": false,
+    "error": "cannot import name 'FitnessDimensionCalculator' from 'fitness_dimensions' (/Users/kfowler/Projects/fitness_dimensions.py)"
+  },
+  "genome_encoding": {
+    "success": false,
+    "error": "name 'Any' is not defined"
+  },
+  "evolution_engine": {
+    "success": false,
+    "error": "EvolutionEngine.__init__() got an unexpected keyword argument 'population_size'"
+  },
+  "data_pipeline": {
+    "success": false,
+    "error": "No module named 'psycopg2'"
+  },
+  "analysis_tools": {
+    "success": false,
+    "error": "cannot import name 'PatternDetector' from 'pattern_detector' (/Users/kfowler/Projects/acp-genome-infrastructure/pattern_detector.py)"
+  },
+  "main_system_integration": {
+    "success": false,
+    "error": "No module named 'bs4'",
+    "traceback": "Traceback (most recent call last):\n  File \"/Users/kfowler/Projects/validate_evolutionary_system.py\", line 336, in test_main_system_integration\n    from evolutionary_joke_system import EvolutionaryJokeSystem\n  File \"/Users/kfowler/Projects/evolutionary_joke_system.py\", line 18, in <module>\n    from joke_crawler import JokeCrawler, JokeSource\n  File \"/Users/kfowler/Projects/joke_crawler.py\", line 14, in <module>\n    from bs4 import BeautifulSoup\nModuleNotFoundError: No module named 'bs4'\n"
+  },
+  "end_time": 1754731070.5762298,
+  "total_duration": 8.012658834457397,
+  "success_rate": 12.5
+}

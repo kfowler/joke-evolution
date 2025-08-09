@@ -1,0 +1,65 @@
+[package]
+name = "acp_rust_core"
+version = "0.1.0"
+edition = "2021"
+authors = ["Claude Code <claude@anthropic.com>"]
+description = "High-performance Rust components for ACP genome processing"
+license = "MIT"
+
+[lib]
+name = "acp_rust_core"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# Serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Numerical computing with SIMD
+ndarray = { version = "0.15", features = ["serde"] }
+rayon = "1.7"
+
+# Memory-efficient data structures
+smallvec = "1.11"
+fnv = "1.0"
+
+# SIMD optimizations
+wide = "0.7"
+
+# Python bindings
+pyo3 = { version = "0.20", features = ["extension-module"] }
+numpy = "0.20"
+
+# Performance profiling
+tracing = "0.1"
+tracing-subscriber = "0.3"
+
+# Random number generation
+rand = "0.8"
+rand_distr = "0.4"
+
+# Hashing and checksums
+sha2 = "0.10"
+blake3 = "1.5"
+
+[dev-dependencies]
+criterion = { version = "0.5", features = ["html_reports"] }
+
+[[bench]]
+name = "vector_operations"
+harness = false
+
+[[bench]]
+name = "genome_processing"
+harness = false
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+overflow-checks = false
+
+[profile.release-with-debug]
+inherits = "release"
+debug = true

@@ -1,0 +1,100 @@
+# Core Data Processing
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Web Scraping and HTTP
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+scrapy>=2.11.0
+selenium>=4.15.0
+urllib3>=2.0.0
+
+# Social Media APIs
+praw>=7.7.0  # Reddit API
+tweepy>=4.14.0  # Twitter API
+facebook-sdk>=3.1.0  # Facebook API (optional)
+
+# Natural Language Processing
+nltk>=3.8.1
+spacy>=3.7.0
+textblob>=0.17.1
+transformers>=4.34.0  # For advanced NLP models
+torch>=2.1.0  # PyTorch for ML models
+
+# Database Support
+sqlite3  # Built into Python
+psycopg2-binary>=2.9.7  # PostgreSQL adapter
+sqlalchemy>=2.0.0  # ORM support
+
+# Data Analysis and Statistics
+scipy>=1.11.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Configuration and Environment
+python-decouple>=3.8
+pyyaml>=6.0.1
+python-dotenv>=1.0.0
+
+# Utility Libraries
+python-dateutil>=2.8.2
+pytz>=2023.3
+tqdm>=4.66.0  # Progress bars
+colorama>=0.4.6  # Colored terminal output
+
+# Web Browser Automation
+webdriver-manager>=4.0.0  # Automatic WebDriver management
+
+# Data Validation and Schema
+marshmallow>=3.20.0
+jsonschema>=4.19.0
+
+# Async Support (for advanced crawling)
+aiohttp>=3.8.6
+asyncio-throttle>=1.0.2
+
+# Rate Limiting and Retry Logic
+ratelimit>=2.2.1
+tenacity>=8.2.3
+
+# Logging and Monitoring
+structlog>=23.2.0
+prometheus-client>=0.17.1  # For metrics
+
+# Data Export and Serialization
+openpyxl>=3.1.0  # Excel support
+h5py>=3.9.0  # HDF5 support
+pyarrow>=13.0.0  # Parquet support
+
+# Image Processing (for meme analysis if needed)
+Pillow>=10.0.0
+opencv-python>=4.8.0  # Optional for advanced image analysis
+
+# Machine Learning Pipeline Support
+joblib>=1.3.0
+dask>=2023.9.0  # Distributed computing
+
+# Testing and Development
+pytest>=7.4.0
+pytest-cov>=4.1.0
+black>=23.9.0  # Code formatting
+flake8>=6.1.0  # Linting
+mypy>=1.5.0  # Type checking
+
+# Optional: Advanced Analytics
+networkx>=3.1  # Graph analysis for joke relationship networks
+gensim>=4.3.0  # Topic modeling
+wordcloud>=1.9.0  # Word cloud generation
+
+# Optional: Performance Optimization
+numba>=0.58.0  # JIT compilation for performance
+cython>=3.0.0  # C extensions
+
+# Web Framework (if building API)
+fastapi>=0.103.0
+uvicorn>=0.23.0
+
+# Documentation Generation
+sphinx>=7.2.0
+sphinx-rtd-theme>=1.3.0
